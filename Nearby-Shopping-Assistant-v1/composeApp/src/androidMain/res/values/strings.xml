@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Nearby-Shopping-Assistant-v1</string>
+    <string name="default_web_client_id">YOUR_DEFAULT_WEB_CLIENT_ID_HERE</string>
+    <!-- <string name="google_maps_key">YOUR_API_KEY_HERE</string>  -->
+    <!-- can't use it because of billing issues -->
+    <string name="geoapify_api_key">YOUR_GEOAPIFY_API_KEY_HERE</string>
+</resources>
